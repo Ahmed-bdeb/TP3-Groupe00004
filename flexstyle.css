@@ -1,0 +1,23 @@
+.flex1 {
+display:flex; 
+/*Propriete Necessaire pour pouvoir utiliser la methode Flexbox. */
+padding: 20px;
+flex-direction:row ;
+/*Pour aligner les elements sur l axe horizontal.*/
+justify-content:space-between; 
+/*afin de centrer les elements du verticalement.*/
+
+align-items:flex-start; 
+/* Pour aligner les elements sur l axe perpendiculaire a l axe d alignement
+ choisi dans la propriete flex-direction, dans ce cas l axe vertical.*/
+
+ width: 40%;
+ box-sizing: border-box;
+ border: 2px solid black;
+
+}
+.item001 {width: 75%; border: 2px solid black; padding-left: 15px;}
+.item002 {width: 25%; margin-left: 15px;padding-left: 15px; box-sizing: content-box;
+
+
+}
